@@ -1,0 +1,38 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(#212020, #222121, #1d1c1c);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+header {
+  padding: 1rem;
+  color: #000000;
+  background-color: #fff;
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 50vh;
+}
+
+article img {
+    width: 400px;
+    border-radius: 8px;
+}
+
+footer {
+  padding: 1rem;
+  text-align: center;
+  background-color: #fff;
+}
