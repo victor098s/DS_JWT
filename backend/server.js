@@ -31,7 +31,7 @@ app.post("/login", (req, res) => {
     const payload = { userId: usuarioCadastrado.id };
 
     // 3. Gera o Token! (Assina o token com nosso SEGREDO e define validade de 1 hora)
-    const token = jwt.sign(payload, SEGREDO, { expiresIn: "0.025h" });
+    const token = jwt.sign(payload, SEGREDO, { expiresIn: "1h" });
 
     // 4. Devolve o token para o front-end
     return res.json({ auth: true, token: token });
